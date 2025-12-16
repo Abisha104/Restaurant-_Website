@@ -1,0 +1,316 @@
+    /* Navbar */
+    .navbar-brand{
+      height: 40px;
+    }
+    .navbar {
+      transition: background 0.3s;
+    }
+    .navbar-nav .nav-link {
+      color: black;
+      font-weight: 300;
+      margin-right: 15px;
+      transition: color 0.3s;
+      font-size: medium;
+    }
+    .navbar-nav .nav-link:hover {
+      color: #FF5500;
+    }
+    
+.navbar .dropdown-toggle::after {
+  display: none;
+}
+
+
+.navbar .dropdown:hover .dropdown-menu {
+  display: block;
+  margin-top: 0;
+}
+
+   
+    .btn-order {
+      position: relative;
+      color: black;
+      border: 1px solid #FF5500;
+      overflow: hidden;
+      font-size: small;
+      padding: 12px;
+    }
+    .btn-order::before {
+      content: "";
+      position: absolute;
+      top: -100%;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: #FF5500;
+      transition: top 0.4s;
+      z-index: -1;
+    }
+    .btn-order:hover::before {
+      top: 0;
+    }
+    .btn-order:hover {
+      color: rgb(8, 8, 8);
+    }
+/* home section */
+    .home {
+  height: 55vh;
+  background: url('images/bg1.png') no-repeat center center/cover;
+  display: flex;
+  justify-content: flex-start; /* Start content from left */
+  align-items: center;
+  padding-left: 10%; /* uniform margin-left for all */
+  text-align: left;
+  color: rgb(14, 13, 13);
+}
+
+.home-content {
+  max-width: 650px;
+  margin-left: 15%;
+}
+
+ /* Blog Card */
+    .blog-card {
+      background: #fff;
+      overflow: hidden;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      transition: 0.3s;
+      border-radius: 6px;
+      
+    }
+    .blog-meta span {
+      font-size: 13px;
+      color: gray;
+      transition: color 0.3s ease;
+      cursor: pointer;
+    }
+    .blog-meta span:hover { color: #ff4500; }
+    p { font-size: small; }
+
+    .author-box {
+      background: #f9f9ff;
+      border-radius: 8px;
+      padding: 20px;
+      margin: 20px 0;
+    }
+    .author-box img {
+      border-radius: 50%;
+      width: 70px;
+      height: 70px;
+      object-fit: cover;
+    }
+    .comment-box img {
+      border-radius: 50%;
+      width: 55px;
+      height: 55px;
+      object-fit: cover;
+    }
+    .comment-meta { font-size: 12px; color: gray; }
+    .comment-box { margin-bottom: 25px; }
+    .reply {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: #007bff;
+      cursor: pointer;
+    }
+
+    /* Sidebar */
+    .sidebar-section {
+      background: #fff;
+      padding: 15px;
+      margin-bottom: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      border-radius: 6px;
+    }
+    .sidebar-section h6 { font-weight: bold; margin-bottom: 15px; font-size: small; }
+    .sidebar-section ul li { margin-bottom: 8px; font-size: small; cursor: pointer; }
+    .sidebar-section ul li:hover { color: #ff4500; }
+
+    .recent-post {
+      display: flex;
+      margin-bottom: 12px;
+      cursor: pointer;
+    }
+    .recent-post img {
+      width: 50px;
+      height: 50px;
+      object-fit: cover;
+      border-radius: 6px;
+      margin-right: 10px;
+    }
+    .recent-post p { margin: 0; transition: color 0.3s ease; font-size: small; }
+    .recent-post:hover p { color: #ff4500; }
+
+    .tag-cloud a {
+      display: inline-block;
+      margin: 5px 5px 0 0;
+      padding: 5px 10px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      font-size: small;
+      color: #555;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+    .tag-cloud a:hover { background: #ff4500; color: #fff; }
+
+    .insta-feed img {
+      width: 30%;
+      margin: 1%;
+      border-radius: 6px;
+    }
+
+    /* Contact Section */
+    .contact-section {
+      padding: 50px 0;
+      font-size: small;
+    }
+    .contact-form textarea,
+    .contact-form input {
+      border-radius: 0;
+      border: 1px solid #ddd;
+      padding: 12px;
+      font-size: small;
+    }
+    .contact-section button {
+      border: 1px solid #e1521e;
+      color: #ff4500;
+      padding: 10px 30px;
+      background: transparent;
+      transition: 0.3s;
+    }
+    .contact-section button:hover { background: #ff4500; color: #fff; }
+
+    @media (max-width: 320px){
+      .blog-container{
+        max-width: 100%;
+        flex: 0 0 100%;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .insta-feed img { width: 48%; }
+    }
+
+      @media (max-width: 992px) {
+      .blog-section, .sidebar-section {
+        flex: 0 0 100%;
+        max-width: 100%;
+      }
+    }
+
+    
+    /* Sticky Navbar Style Change */
+    .navbar.scrolled {
+      background: white !important;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+
+     footer {
+      background: url("images/foot.png") no-repeat center center/cover;
+      color: #ccc;
+      padding: 60px 20px 20px;
+    }
+
+    .footer-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 30px;
+      max-width: 1200px;
+      margin: auto;
+      margin-top: 80px;
+      margin-right: 80px;
+    }
+
+
+    .footer-links h4 {
+      color: #fff;
+      margin-bottom: 15px;
+      font-size: 16px;
+    }
+
+    .footer-links ul {
+      list-style: none;
+    }
+
+    .footer-links ul li {
+      margin-bottom: 10px;
+    }
+
+    .footer-links ul li a {
+      color: #ccc;
+      text-decoration: none;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .footer-links ul li a:hover {
+      color: #ff6600;
+    }
+
+    .instagram-feed {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 5px;
+    }
+
+    .instagram-feed img {
+      width: 100%;
+      height: 70px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+      margin-top: 40px;
+      padding-top: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 10px;
+    }
+
+    .footer-bottom p {
+      font-size: 14px;
+      color: #aaa;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 15px;
+    }
+
+    .social-icons a {
+      color: #ccc;
+      font-size: 16px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: #ff6600;
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 768px) {
+      .footer-container {
+        grid-template-columns: 1fr 1fr;
+      }
+      .instagram-feed img {
+        height: 60px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .footer-container {
+        grid-template-columns: 1fr;
+      }
+      .instagram-feed {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }

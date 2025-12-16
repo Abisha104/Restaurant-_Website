@@ -1,0 +1,266 @@
+
+ /* Navbar */
+    .navbar-brand{
+      height: 40px;
+    }
+    .navbar {
+      transition: background 0.3s;
+    }
+    .navbar-nav .nav-link {
+      color: black;
+      font-weight: 300;
+      margin-right: 15px;
+      transition: color 0.3s;
+      font-size: medium;
+    }
+    .navbar-nav .nav-link:hover {
+      color: #FF5500;
+    }
+    
+.navbar .dropdown-toggle::after {
+  display: none;
+}
+
+
+.navbar .dropdown:hover .dropdown-menu {
+  display: block;
+  margin-top: 0;
+}
+
+   
+    .btn-order {
+      position: relative;
+      color: black;
+      border: 1px solid #FF5500;
+      overflow: hidden;
+      font-size: x-small;
+      padding: 12px;
+    }
+    .btn-order::before {
+      content: "";
+      position: absolute;
+      top: -100%;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: #FF5500;
+      transition: top 0.4s;
+      z-index: -1;
+    }
+    .btn-order:hover::before {
+      top: 0;
+    }
+    .btn-order:hover {
+      color: rgb(8, 8, 8);
+    }
+/* home section */
+    .home {
+  height: 70vh;
+  background: url('images/bg1.png') no-repeat center center/cover;
+  display: flex;
+  justify-content: flex-start; /* Start content from left */
+  align-items: center;
+  padding-left: 10%; /* uniform margin-left for all */
+  text-align: left;
+  color: rgb(14, 13, 13);
+  margin-top: 0px;
+}
+
+.home-content {
+  max-width: 650px;
+  margin-left: 15%;
+}
+
+
+.home h1 {
+  font-size: 5vh;
+  font-weight: bolder;
+  color: black;
+  margin-top: 20px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  letter-spacing: 2px;
+  font-size: xxx-large;
+}
+
+
+
+
+/* Responsive Tweaks */
+@media (max-width: 992px) {   /* Tablets */
+
+  .home-content h1{
+    font-size: 1.9rem;
+  }
+  
+}
+
+@media (max-width: 768px) {   /* Mobiles */
+  
+    .home-content h1{
+    font-size: 1.5rem;
+  }
+    
+}
+
+@media (max-width: 480px) {   /* Small Mobiles */
+  
+    .home-content h1{
+    font-size: 0.9rem;
+    
+  }
+  .home-content{
+    margin-left: 25%;
+
+  }
+    
+}
+
+.contact-section {
+      padding: 50px 0;
+      margin-top: 6%;
+    }
+    .contact-form textarea,
+    .contact-form input {
+      border-radius: 0;
+      border: 1px solid #ddd;
+      padding: 12px;
+      font-size: 14px;
+    }
+    .contact-form button {
+      border: 1px solid #ff4500;
+      color: #ff4500;
+      padding: 12px 40px;
+      background: transparent;
+      transition: 0.3s;
+    }
+    .contact-form button:hover {
+      background: #ff4500;
+      color: #fff;
+    }
+    
+    .contact-info i {
+      font-size: 22px;
+      color: #6d6b6b;
+      margin-right: 5px;
+    }
+    .contact-info p {
+      margin: 0;
+      font-size: 14px;
+    }
+    .contact-info strong {
+      font-weight: 600;
+      margin-left: 5px;
+    }
+
+    
+     footer {
+      background: url("images/foot.png") no-repeat center center/cover;
+      color: #ccc;
+      padding: 60px 20px 20px;
+    }
+
+    .footer-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 30px;
+      max-width: 1200px;
+      margin: auto;
+      margin-top: 80px;
+      margin-right: 80px;
+    }
+
+
+    .footer-links h4 {
+      color: #fff;
+      margin-bottom: 15px;
+      font-size: 16px;
+    }
+
+    .footer-links ul {
+      list-style: none;
+    }
+
+    .footer-links ul li {
+      margin-bottom: 10px;
+    }
+
+    .footer-links ul li a {
+      color: #ccc;
+      text-decoration: none;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .footer-links ul li a:hover {
+      color: #ff6600;
+    }
+
+    .instagram-feed {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 5px;
+    }
+
+    .instagram-feed img {
+      width: 100%;
+      height: 70px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+      margin-top: 40px;
+      padding-top: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 10px;
+    }
+
+    .footer-bottom p {
+      font-size: 14px;
+      color: #aaa;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 15px;
+    }
+
+    .social-icons a {
+      color: #ccc;
+      font-size: 16px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: #ff6600;
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 768px) {
+      .footer-container {
+        grid-template-columns: 1fr 1fr;
+      }
+      .instagram-feed img {
+        height: 60px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .footer-container {
+        grid-template-columns: 1fr;
+      }
+      .instagram-feed {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    /* Sticky Navbar Style Change */
+   .scrolled {
+      background: rgb(250, 247, 247) !important;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }

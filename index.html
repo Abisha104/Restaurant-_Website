@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant</title>
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+<!-- jQuery (LOAD ONCE & FIRST) -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- jQuery UI -->
+<link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+<script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+
+<!-- Timepicker -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/timepicker/1.3.5/jquery.timepicker.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/timepicker/1.3.5/jquery.timepicker.min.js"></script>
+
+<!-- Your CSS -->
+<link rel="stylesheet" href="style.css">
+
+<!-- Your JS (LOAD LAST) -->
+<script src="script.js"></script>
+
+
+</head>
+
+
+<body>
+   <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top bg-transparent">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+      <img src="./images/logo.png.webp" style="height: 40px;" alt="Logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link" href="blog.html">Blog</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+            <li><a class="dropdown-item" href="blogdetail.html">Blog Detail</a></li>
+            <li><a class="dropdown-item" href="blogelement.html">Element</a></li>
+          </ul>
+        </li>
+
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item">
+            <a class="btn btn-order ms-lg-3 mt-3 mt-lg-0" href="#">Order Online</a>
+          </li>
+        </ul>
+      </div>  
+    </div>
+  </nav>
+
+<!-- home section -->
+<section class="home d-flex align-items-center" id="home">
+  <div class="home-content">
+    <p class="slide-text" style="color: #FF5500;">Diacover Your Taste</p>
+    <h1 class="slide-text">We believe good food <br>offer great smile</h1>
+    <p class="slide-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. <br>Est odio magni optio laborum nemo nisi!</p>
+    <a href="#" class="btn btn-reserve slide-text">Reservation</a>
+  </div>
+</section>
+
+   <!-- About Section -->
+<section id="about" class="about-section py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      
+      <!-- Left Content -->
+      <div class="col-lg-6 mb-4 mb-lg-0">
+        <span class="tagline">Discover Your Taste</span>
+        <h2 class="fw-bold mb-3">We Provide Good Food<br>For Your Family!</h2>
+        <p class="mb-4">
+          Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. 
+          Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+        </p>
+
+        <!-- Features with icons + text -->
+        <div class="row g-4">
+          <div class="col-6 d-flex">
+            <img src="images/1.jpg
+            " alt="Fresh & Healthy" class="feature-icon me-3">
+            <div>
+              <h6 class="mb-1">Fresh & Healthy</h6>
+              <p class="small text-muted mb-0">Ut enim ad minim veniam, quis nostrud exer.</p>
+            </div>
+          </div>
+          <div class="col-6 d-flex">
+            <img src="images/2.webp" alt="Best Drinks" class="feature-icon me-3">
+            <div>
+              <h6 class="mb-1">Best Drinks</h6>
+              <p class="small text-muted mb-0">Ut enim ad minim veniam, quis nostrud exer.</p>
+            </div>
+          </div>
+          <div class="col-6 d-flex">
+            <img src="images/3.png" alt="Customer Satisfaction" class="feature-icon me-3">
+            <div>
+              <h6 class="mb-1">Customer Satisfaction</h6>
+              <p class="small text-muted mb-0">Ut enim ad minim veniam, quis nostrud exer.</p>
+            </div>
+          </div>
+          <div class="col-6 d-flex">
+            <img src="images/1.jpg" alt="Quality Service" class="feature-icon me-3">
+            <div>
+              <h6 class="mb-1">Quality Service</h6>
+              <p class="small text-muted mb-0">Ut enim ad minim veniam, quis nostrud exer.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Image -->
+      <div class="col-lg-6 text-center">
+        <img src="images/about.png.webp" alt="Chef" class="img-fluid rounded shadow">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="menu-section" id="menu">
+    
+
+    <img src="images/screen1.png" alt="side" class="left-img">
+    <img src="images/screen2.png" class="right-img">
+  
+
+    <p>Our Offered Menu</p>
+    <h2>Some Trendy And Popular<br> Courses Offered</h2>
+
+    <!-- Tabs -->
+    <div class="menu-tabs">
+      <button class="active"  data-target="#special">Special</button>
+      <button  data-target="#lunch">Lunch</button>
+      <button data-target="#breakfast">Breakfast</button>
+      <button data-target="#dinner">Dinner</button>
+    </div>
+  </section>
+    <!-- Menu Grids -->
+    <div class="container-fluid">
+      <div id="special" class="menu-grid">
+        <div class="menu-item">
+          <img src="images/img2.webp" alt="Dessert" style="height: 400px; width: 100%;">
+          <div class="menu-overlay">
+            <p style="color: #FF5500; font-size: large;">$12</p>
+            <h4 style="font-size: xx-large; margin-top: 10px;">Delicious Food</h4>
+            <p style="margin-top: 15px;">Ut enim ad minim veniam quis nostr.</p>
+             <a href="#" class="btn btn-ordernow slide-text" >0rder Now</a>
+          </div>
+        </div>
+        <div class="menu-item" >
+          <img src="images/img1.jpg" alt="Ice Cream" style="height: 400px;width: 100%; ">
+          <div class="menu-overlay">
+            <p style="color: #FF5500; font-size: large;">$12</p>
+            <h4 style="font-size: xx-large; margin-top: 10px;">Delicious Food</h4>
+            <p style="margin-top: 15px;">Ut enim ad minim veniam quis nostr.</p>
+             <a href="#" class="btn btn-ordernow slide-text" >0rder Now</a>
+          </div>
+        </div>
+
+      <div class="special stack">
+        <div class="menu-item" >
+          <img src="images/img4.jpg" alt="Dessert" style="height: 200px; ">
+          <div class="menu-overlay">
+             <p style="color: #FF5500; font-size: large;">$12</p>
+            <h4 style="font-size: x-large; margin-top: 8px;">Delicious Food</h4>
+            <p style="margin-top: 10px;">Ut enim ad minim veniam quis nostr.</p>
+             <a href="#" class="btn btn-ordernow slide-text" >0rder Now</a>
+          </div>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/img3.webp" alt="Ice Cream" style="height: 200px;" >
+          <div class="menu-overlay">
+           <p style="color: #FF5500; font-size: large;">$12</p>
+            <h4 style="font-size: x-large; margin-top: 8px;">Delicious Food</h4>
+            <p style="margin-top: 10px;">Ut enim ad minim veniam quis nostr.</p>
+             <a href="#" class="btn btn-ordernow slide-text" >0rder Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+      <div id="lunch" class="menu-grid active">
+       <div class="menu-item">
+          <img src="images/img1.jpg" alt="Dessert" style="height: 400px; width: 100%;">
+          <div class="menu-overlay">
+            <p style="color: #FF5500; font-size: large;">$12</p>
+            <h4 style="font-size: xx-large; margin-top: 10px;">Delicious Food</h4>
+            <p style="margin-top: 15px;">Ut enim ad minim veniam quis nostr.</p>
+             <a href="#" class="btn btn-ordernow slide-text" >0rder Now</a>
+          </div>
+        </div>
+        <div class="menu-item" >
+          <img src="images/img2.webp" alt="Ice Cream" style="height: 400px;width: 100%; ">
+          <div class="menu-overlay">
+            <p style="color: #FF5500; font-size: large;">$12</p>
+            <h4 style="font-size: xx-large; margin-top: 10px;">Delicious Food</h4>
+            <p style="margin-top: 15px;">Ut enim ad minim veniam quis nostr.</p>
+             <a href="#" class="btn btn-ordernow slide-text" >0rder Now</a>
+          </div>
+        </div>
+
+      <div class="special stack">
+        <div class="menu-item" >
+          <img src="images/img3.webp" alt="Dessert" style="height: 200px; ">
+          <div class="menu-overlay">
+             <p style="color: #FF5500; font-size: large;">$12</p>
+            <h4 style="font-size: x-large; margin-top: 8px;">Delicious Food</h4>
+            <p style="margin-top: 10px;">Ut enim ad minim veniam quis nostr.</p>
+             <a href="#" class="btn btn-ordernow slide-text" >0rder Now</a>
+          </div>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/img4.jpg" alt="Ice Cream" style="height: 200px;" >
+          <div class="menu-overlay">
+           <p style="color: #FF5500; font-size: large;">$12</p>
+            <h4 style="font-size: x-large; margin-top: 8px;">Delicious Food</h4>
+            <p style="margin-top: 10px;">Ut enim ad minim veniam quis nostr.</p>
+             <a href="#" class="btn btn-ordernow slide-text" >0rder Now</a>
+          </div>
+        </div>
+      </div>
+      </div>
+
+      <div id="breakfast" class="menu-grid">
+      <div class="special stack">
+        <div class="menu-item" >
+          <img src="images/img4.jpg" alt="Dessert" style="height: 200px; ">
+          <div class="menu-overlay">
+             <p style="color: #FF5500; font-size: large;">$12</p>
+            <h4 style="font-size: x-large; margin-top: 8px;">Delicious Food</h4>
+            <p style="margin-top: 10px;">Ut enim ad minim veniam quis nostr.</p>
+             <a href="#" class="btn btn-ordernow slide-text" >0rder Now</a>
+          </div>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/img3.webp" alt="Ice Cream" style="height: 200px;" >
+          <div class="menu-overlay">
+           <p style="color: #FF5500; font-size: large;">$12</p>
+            <h4 style="font-size: x-large; margin-top: 8px;">Delicious Food</h4>
+            <p style="margin-top: 10px;">Ut enim ad minim veniam quis nostr.</p>
+             <a href="#" class="btn btn-ordernow slide-text" >0rder Now</a>
+          </div>
+        </div>
+      </div>
+        <div class="menu-item">
+          <img src="images/img1.jpg" alt="Dessert" style="height: 400px; width: 100%;">
+          <div class="menu-overlay">
+            <p style="color: #FF5500; font-size: large;">$12</p>
+            <h4 style="font-size: xx-large; margin-top: 10px;">Delicious Food</h4>
+            <p style="margin-top: 15px;">Ut enim ad minim veniam quis nostr.</p>
+             <a href="#" class="btn btn-ordernow slide-text" >0rder Now</a>
+          </div>
+        </div>
+        <div class="menu-item" >
+          <img src="images/img2.webp" alt="Ice Cream" style="height: 400px;width: 100%; ">
+          <div class="menu-overlay">
+            <p style="color: #FF5500; font-size: large;">$12</p>
+            <h4 style="font-size: xx-large; margin-top: 10px;">Delicious Food</h4>
+            <p style="margin-top: 15px;">Ut enim ad minim veniam quis nostr.</p>
+             <a href="#" class="btn btn-ordernow slide-text" >0rder Now</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div id="dinner" class="menu-grid">
+         <div class="special stack">
+        <div class="menu-item" >
+          <img src="images/img4.jpg" alt="Dessert" style="height: 200px; ">
+          <div class="menu-overlay">
+             <p style="color: #FF5500; font-size: large;">$12</p>
+            <h4 style="font-size: x-large; margin-top: 8px;">Delicious Food</h4>
+            <p style="margin-top: 10px;">Ut enim ad minim veniam quis nostr.</p>
+             <a href="#" class="btn btn-ordernow slide-text" >0rder Now</a>
+          </div>
+        </div>
+
+        <div class="menu-item">
+          <img src="images/img1.jpg" alt="Ice Cream" style="height: 200px;" >
+          <div class="menu-overlay">
+           <p style="color: #FF5500; font-size: large;">$12</p>
+            <h4 style="font-size: x-large; margin-top: 8px;">Delicious Food</h4>
+            <p style="margin-top: 10px;">Ut enim ad minim veniam quis nostr.</p>
+             <a href="#" class="btn btn-ordernow slide-text" >0rder Now</a>
+          </div>
+        </div>
+      </div>
+        <div class="menu-item">
+          <img src="images/img2.webp" alt="Dessert" style="height: 400px; width: 100%;">
+          <div class="menu-overlay">
+            <p style="color: #FF5500; font-size: large;">$12</p>
+            <h4 style="font-size: xx-large; margin-top: 10px;">Delicious Food</h4>
+            <p style="margin-top: 15px;">Ut enim ad minim veniam quis nostr.</p>
+             <a href="#" class="btn btn-ordernow slide-text" >0rder Now</a>
+          </div>
+        </div>
+        <div class="menu-item" >
+          <img src="images/img3.webp" alt="Ice Cream" style="height: 400px;width: 100%; ">
+          <div class="menu-overlay">
+            <p style="color: #FF5500; font-size: large;">$12</p>
+            <h4 style="font-size: xx-large; margin-top: 10px;">Delicious Food</h4>
+            <p style="margin-top: 15px;">Ut enim ad minim veniam quis nostr.</p>
+             <a href="#" class="btn btn-ordernow slide-text" >0rder Now</a>
+          </div>
+        </div>
+    </div>
+  </section>
+  
+<section class="about-section">
+    <div class="container">
+      <div class="row align-items-center"> 
+        <!-- Image -->
+        <div class="col-lg-6 mb-4 mb-lg-0 about-img">
+          <img src="images/about2.png.webp" alt="Food Plate" style="width: 60%; margin-left: 25%;">
+        </div> 
+        <!-- Text -->
+         <div class="col-lg-6 about-text" style="margin-right:10%; ">
+          <h6>About Our Restaurant</h6>
+          <h2>We Provide Good Food <br>For Your Family!</h2>
+          <p>Ut enim acgsd minim veniam, quxcis nostrud exercitation ullamco laboris nisi ufist aliquip ex ea commodo consequat is aute irure m, quis nostrud exer.</p>
+          <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected our, or randomised words which don’t look even slightly believab If you are going to use a passage.</p>
+          <a href="#" class="btn btn-outline-custom">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+
+  <section class="booking-section">
+    <div class="container">
+      <div class="booking-content">
+        <h6>About Our Restaurant</h6>
+        <h2>Book A Table</h2>
+      </div>
+      <form class="booking-form row g-3 justify-content-center">
+        
+        <!-- Person Dropdown -->
+        <div class="col-12 col-md-3">
+          <select class="form-select">
+            <option selected disabled>👤 Person</option>
+            <option value="1">1 Person</option>
+            <option value="2">2 People</option>
+            <option value="3">3 People</option>
+            <option value="4">4 People</option>
+          </select>
+        </div>
+
+        <!-- Date Picker -->
+        <div class="col-12 col-md-3">        
+          <input type="text" id="datePicker" placeholder="📅 Select Date" class="form-control">
+        </div>
+
+
+        <!-- Time Picker -->
+        <div class="col-12 col-md-3">
+         <input type="text" id="timePicker" placeholder="⏰ Select Time" class="form-control">
+        </div>
+
+        <!-- Submit Button -->
+        <div class="col-12 col-md-2 d-grid">
+          <button type="submit" class="btn-book">Book Now</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+
+  
+  <section class="services-section">
+    <div class="container">
+      <h6>Services We Offer</h6>
+      <h2>Our Best Services</h2>
+      <div class="row justify-content-center">
+        
+        <!-- Service 1 -->
+        <div class="col-md-4">
+          <div class="service-box">
+             <img src="images/1.jpg" alt="Quality Service" class="feature-icon me-3 mb-3">
+            <h5>Best Chef</h5>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore.</p>
+          </div>
+        </div>
+        
+        <!-- Service 2 (Active) -->
+        <div class="col-md-4">
+          <div class="service-box active">
+            <img src="images/2.webp" alt="Quality Service" class="feature-icon me-3 mb-3 ">
+            <h5>Quality Food</h5>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore.</p>
+          </div>
+        </div>
+        
+        <!-- Service 3 -->
+        <div class="col-md-4">
+          <div class="service-box">
+              <img src="images/1.jpg" alt="Quality Service" class="feature-icon me-3 mb-3 ">
+            <h5>Perfect Cook</h5>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="aboutr-section">
+    <div class="container">
+      <div class="row justify-content-lg-end">
+        
+        <!-- Content Right on Desktop, Center on Mobile -->
+        <div class="col-lg-6 col-md-12 aboutr-content">
+          <h6>About Our Restaurant</h6>
+          <h2>We Provide Good Food <br> For Your Family!</h2>
+          <p>Ut enim acgsd minim veniam, quxcis nostrud exercitation ullamco laboris nisi ufsit aliquip ex ea commodo consequat is aute irure m, quis nostrud exer.</p>
+          
+          <!-- Subscribe Form -->
+          <form class="subscribe-box">
+            <input type="email" placeholder="Your Email" required>
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+    <section class="container py-5" style="max-width: 1000px;">
+    <div class="text-center mb-5">
+      <h6 class="text-warning">Our New Blog News</h6>
+      <h2 class="fw-bold">Our Recent News</h2>
+    </div>
+
+    <div class="row g-4">
+      <!-- Card 1 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="blog-card">
+          <img src="images/blog1.png.webp" alt="Blog Image 1">
+          <div class="card-overlay">
+            <small>23 DEC, 2020</small>
+            <h5>Addiction When Food Plate Becomes</h5>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="blog-card">
+          <img src="images/blog2.png.webp" alt="Blog Image 2">
+          <div class="card-overlay">
+            <small>23 DEC, 2020</small>
+            <h5>Addiction When Food Plate Becomes</h5>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="blog-card">
+          <img src="images/blog3.png.webp" alt="Blog Image 3">
+          <div class="card-overlay">
+            <small>23 DEC, 2020</small>
+            <h5>Addiction When Food Plate Becomes</h5>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <footer>
+    <div class="footer-container">
+
+      <!-- Logo -->
+      <div class="footer-logo">
+        <img src="./images/logo.png.webp" style="height: 80px;" alt="Logo">
+      </div>
+
+      <!-- Navigation -->
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Events</a></li>
+          <li><a href="#">Testimonial</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Contacts</a></li>
+        </ul>
+      </div>
+
+      <!-- Links -->
+      <div class="footer-links">
+        <h4>Useful Links</h4>
+        <ul>
+          <li><a href="#">Registration</a></li>
+          <li><a href="#">Login</a></li>
+          <li><a href="#">Policy</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+        </ul>
+      </div>
+
+      <!-- Instagram Feed -->
+      <div class="footer-links">
+        <h4>Instagram Feed</h4>
+        <div class="instagram-feed">
+          <img src="images/img1.jpg" alt="insta1">
+          <img src="images/img2.webp" alt="insta2">
+          <img src="images/img3.webp" alt="insta3">
+          <img src="images/img4.jpg" alt="insta4">
+          <img src="images/image1.jpg" alt="insta5">
+          <img src="images/getImage.gif" alt="insta6">
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <p>Copyright ©2025 All rights reserved | This template is made with ❤️ by Colorlib</p>
+      <div class="social-icons">
+       <a href=""> <i class="fa-brands fa-twitter"></i></a>
+        <a href=""><i class="fa-brands fa-facebook"></i></a>
+        <a href=""><i class="fa-solid fa-globe"></i></a>
+        <a href=""><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+  </footer>
+
+
+<!-- Preloader -->
+<div id="preloader">
+  <div class="logo-container">
+    <img src="images/logo.png.webp" alt="Logo">
+  </div>
+</div>
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+ 
+</body>
+</html>
